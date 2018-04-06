@@ -1,0 +1,1 @@
+Weights path for VGG19 Network used in Style Transfer - Image and Video
